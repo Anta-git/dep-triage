@@ -1,0 +1,14 @@
+# Secrets and private notes
+.env
+.env.*
+CLAUDE.local.md
+
+# Editors and OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
